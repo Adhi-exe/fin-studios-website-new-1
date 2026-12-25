@@ -140,8 +140,9 @@ button {
 
 .hero-logo {
     display: block;
-    width: min(380px, 75%);
-    margin: 45px auto 25px;
+    width: min(300px, 68%);
+    height: auto;
+    margin: 40px auto 25px;
 }
 
 .hero h1 {
