@@ -1297,3 +1297,55 @@ section[id] {
         scroll-behavior: auto !important;
     }
 }
+
+
+/* PORTFOLIO LINKS */
+.portfolio-card[href] {
+    display: block;
+    color: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.portfolio-card[href]:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 5px;
+}
+
+.project-pending {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #777;
+    text-align: right;
+}
+
+/* MOBILE NAVIGATION TAP TARGET FIX */
+@media (max-width: 768px) {
+    .header, .navbar {
+        position: relative;
+    }
+    .header {
+        position: fixed;
+        z-index: 10000;
+    }
+    .navbar {
+        position: relative;
+    }
+    .menu-toggle {
+        position: relative;
+        z-index: 10002;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        pointer-events: auto;
+        touch-action: manipulation;
+        cursor: pointer;
+    }
+    .menu-toggle i {
+        pointer-events: none;
+    }
+    .nav-links {
+        z-index: 10001;
+    }
+}
