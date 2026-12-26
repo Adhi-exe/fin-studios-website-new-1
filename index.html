@@ -13,6 +13,9 @@
     <meta name="theme-color" content="#080808">
 
     <link rel="stylesheet" href="css/style.css">
+    <meta property="og:title" content="fin. STUDIOS | Where Vision Meets Visuals">
+    <meta property="og:description" content="Photography, videography, event coverage and visual storytelling by fin. STUDIOS, Colombo, Sri Lanka.">
+    <meta property="og:type" content="website">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +24,7 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="icon" type="image/png" href="images/logo_finonly.png">
+    <link rel="icon" type="image/png" href="images/logo_finonly.png">
 </head>
 
 <body>
@@ -35,7 +38,7 @@
                 <img src="images/logo_finonly.png" alt="fin. STUDIOS">
             </a>
 
-            <ul class="nav-links">
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
@@ -46,7 +49,7 @@
 
             <a href="#contact" class="nav-button">LET'S TALK <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 
-            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
                 <i class="fa-solid fa-bars"></i>
             </button>
 
@@ -105,25 +108,37 @@
                 <h2>Beyond the <span>Frame.</span></h2>
             </div>
 
-            <div class="about-content">
+            <div class="about-layout">
+                <div class="about-content">
+                    <span class="about-kicker">A CREATIVE STUDIO FROM COLOMBO, SRI LANKA</span>
+                    <p class="about-lead">
+                        We believe the best visuals do more than look good.
+                        They make you <span>feel something.</span>
+                    </p>
+                    <p>
+                        fin. STUDIOS is an independent creative media production
+                        house built around visual storytelling. We bring ideas
+                        to life through photography, videography, event coverage
+                        and thoughtful post-production.
+                    </p>
+                    <p>
+                        Whether it is a carefully composed frame, a story in motion
+                        or the atmosphere of a live event, our focus stays the same:
+                        create work with intention, character and a point of view.
+                    </p>
+                    <a href="#portfolio" class="about-link">EXPLORE WHAT WE CREATE <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
 
-                <p class="about-lead">
-                    We are fin. STUDIOS — a Colombo-based creative media
-                    production house driven by storytelling, creativity
-                    and the art of visual expression.
-                </p>
-
-                <p>
-                    From photography and videography to event coverage
-                    and post-production, we transform ideas into
-                    meaningful visual experiences.
-                </p>
-
-                <p>
-                    Every frame has a story. Every project is an opportunity
-                    to create something worth remembering.
-                </p>
-
+                <div class="about-visual" aria-label="fin. STUDIOS creative philosophy">
+                    <div class="about-visual-top"><span>THE FIN. APPROACH</span><span>01 — 03</span></div>
+                    <div class="about-visual-mark">fin<span>.</span></div>
+                    <div class="about-principles">
+                        <div><span>01</span><strong>IDEAS</strong><small>Start with a point of view.</small></div>
+                        <div><span>02</span><strong>FRAMES</strong><small>Shape it with intention.</small></div>
+                        <div><span>03</span><strong>STORIES</strong><small>Leave something that lasts.</small></div>
+                    </div>
+                    <div class="about-visual-bottom"><span>WHERE VISION MEETS VISUALS.</span><span>COLOMBO / LK</span></div>
+                </div>
             </div>
 
         </section>
@@ -326,25 +341,59 @@
             <div class="section-heading">
                 <span class="section-label">04 / WORK WITH US</span>
                 <h2>Our <span>Packages.</span></h2>
-                <p>Creative services tailored to your vision.</p>
+                <p>Thoughtful creative solutions, shaped around your project.</p>
             </div>
 
-            <div class="packages-placeholder">
+            <div class="packages-intro">
+                <p>Every project is different. Tell us what you're creating, and we'll put together a quotation that fits your vision, requirements and scale.</p>
+                <span><i class="fa-solid fa-circle-check"></i> CUSTOM QUOTATIONS · NO ONE-SIZE-FITS-ALL PRICING</span>
+            </div>
 
-                <i class="fa-solid fa-box-open"></i>
+            <div class="packages-grid">
+                <article class="package-card">
+                    <div class="package-topline"><span>01</span><i class="fa-solid fa-camera"></i></div>
+                    <span class="package-type">STILL IMAGERY</span>
+                    <h3>Photography<span>.</span></h3>
+                    <p class="package-description">A considered approach to portraits, concepts, products and the moments worth keeping.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Scope and deliverables tailored to your shoot.</p>
+                    <a href="#contact" class="package-link">DISCUSS YOUR SHOOT <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
 
-                <h3>Something for Every Vision.</h3>
+                <article class="package-card package-featured">
+                    <div class="package-topline"><span>02</span><i class="fa-solid fa-video"></i></div>
+                    <span class="package-type">MOTION PICTURES</span>
+                    <h3>Videography<span>.</span></h3>
+                    <p class="package-description">Visual storytelling for creative films, brand content and ideas brought to life on screen.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Planned around the concept and production needs.</p>
+                    <a href="#contact" class="package-link">DISCUSS YOUR FILM <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
 
-                <p>
-                    We're putting together our service packages.
-                    Get in touch to discuss your requirements and receive
-                    a customised quotation.
-                </p>
+                <article class="package-card">
+                    <div class="package-topline"><span>03</span><i class="fa-solid fa-calendar-days"></i></div>
+                    <span class="package-type">LIVE MOMENTS</span>
+                    <h3>Event Coverage<span>.</span></h3>
+                    <p class="package-description">Photography and film coverage that captures the atmosphere, details and defining moments.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Coverage planned for your event and schedule.</p>
+                    <a href="#contact" class="package-link">PLAN YOUR COVERAGE <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
 
-                <a href="#contact" class="button button-primary">
-                    REQUEST A QUOTATION <i class="fa-solid fa-arrow-right"></i>
-                </a>
+                <article class="package-card package-custom">
+                    <div class="package-topline"><span>04</span><i class="fa-solid fa-clapperboard"></i></div>
+                    <span class="package-type">MADE FOR YOUR VISION</span>
+                    <h3>Custom Projects<span>.</span></h3>
+                    <p class="package-description">Have something different in mind? Let's shape a creative solution around your brief.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">For collaborations and projects beyond the usual.</p>
+                    <a href="#contact" class="package-link">LET'S TALK <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
 
+            <div class="packages-bottom">
+                <p>Have a specific brief or need more than one service?</p>
+                <a href="#contact" class="button button-primary">REQUEST A QUOTATION <i class="fa-solid fa-arrow-right"></i></a>
             </div>
 
         </section>
@@ -357,35 +406,55 @@
             <div class="section-heading">
                 <span class="section-label">05 / GET IN TOUCH</span>
                 <h2>Let's Create <span>Something.</span></h2>
-                <p>Have a project in mind? We'd love to hear about it.</p>
+                <p>Tell us a little about your idea. Let's make it happen.</p>
             </div>
 
-            <div class="contact-grid">
+            <div class="contact-layout">
+                <div class="contact-copy">
+                    <span class="contact-kicker">HAVE A PROJECT IN MIND?</span>
+                    <h3>Let's start a<br><span>conversation.</span></h3>
+                    <p>Whether you have a clear brief or just the beginning of an idea, send it our way. Share a few details and we'll take it from there.</p>
+                    <div class="contact-direct">
+                        <a href="mailto:finstudios.07@gmail.com"><i class="fa-solid fa-envelope"></i> finstudios.07@gmail.com</a>
+                        <a href="https://wa.me/94721897134" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> +94 72 189 7134</a>
+                    </div>
+                </div>
 
-                <a href="https://wa.me/94721897134" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    <span>WHATSAPP</span>
-                    <p>+94 72 189 7134</p>
-                </a>
+                <form class="enquiry-form" id="enquiry-form">
+                    <div class="form-row">
+                        <label for="enquiry-name">YOUR NAME <span>*</span></label>
+                        <input id="enquiry-name" name="name" type="text" placeholder="How should we address you?" required maxlength="80">
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-email">EMAIL ADDRESS <span>*</span></label>
+                        <input id="enquiry-email" name="email" type="email" placeholder="you@example.com" required maxlength="120">
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-service">WHAT ARE YOU LOOKING FOR? <span>*</span></label>
+                        <select id="enquiry-service" name="service" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option>Photography</option>
+                            <option>Videography</option>
+                            <option>Event Coverage</option>
+                            <option>Post-Production</option>
+                            <option>Custom Project / Collaboration</option>
+                            <option>Not sure yet</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-message">TELL US ABOUT YOUR PROJECT <span>*</span></label>
+                        <textarea id="enquiry-message" name="message" rows="5" placeholder="A few details about your idea, requirements or plans..." required maxlength="2000"></textarea>
+                    </div>
+                    <button type="submit" class="button button-primary enquiry-submit">SEND ENQUIRY VIA WHATSAPP <i class="fa-brands fa-whatsapp"></i></button>
+                    <p class="form-note"><i class="fa-solid fa-lock"></i> Your message will open in WhatsApp. You can review it before sending.</p>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
 
-                <a href="mailto:finstudios.07@gmail.com" class="contact-card">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>EMAIL</span>
-                    <p>finstudios.07@gmail.com</p>
-                </a>
-
-                <a href="https://www.instagram.com/fin.studios07/" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <i class="fa-brands fa-instagram"></i>
-                    <span>INSTAGRAM</span>
-                    <p>@fin.studios07</p>
-                </a>
-
-                <a href="https://www.youtube.com/channel/UCu-5w-qBLFSG2orbOxcBYsQ" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <i class="fa-brands fa-youtube"></i>
-                    <span>YOUTUBE</span>
-                    <p>fin. STUDIOS</p>
-                </a>
-
+            <div class="contact-social-row">
+                <span>FOLLOW OUR WORK</span>
+                <a href="https://www.instagram.com/fin.studios07/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> INSTAGRAM</a>
+                <a href="https://www.youtube.com/channel/UCu-5w-qBLFSG2orbOxcBYsQ" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> YOUTUBE</a>
             </div>
 
         </section>
@@ -428,4 +497,3 @@
 
 </body>
 </html>
-```
