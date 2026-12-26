@@ -1,90 +1,499 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>fin. STUDIOS</title>
-  <link rel="stylesheet" href="style.css" />
-  <!-- AOS Animate on Scroll CSS -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>fin. STUDIOS | Where Vision Meets Visuals</title>
+
+    <meta name="description" content="fin. STUDIOS is a Colombo-based creative media production house specialising in photography, videography, event coverage and post-production.">
+
+    <meta name="theme-color" content="#080808">
+
+    <link rel="stylesheet" href="css/style.css">
+    <meta property="og:title" content="fin. STUDIOS | Where Vision Meets Visuals">
+    <meta property="og:description" content="Photography, videography, event coverage and visual storytelling by fin. STUDIOS, Colombo, Sri Lanka.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo_finonly.png">
 </head>
+
 <body>
 
-  <header>
-    <nav class="navbar">
-      <img src="images/logo.png" alt="fin. STUDIOS Logo" class="logo">
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <!-- NAVIGATION -->
 
-  <section id="home" class="hero">
-    <h1 data-aos="fade-up">We Are fin. STUDIOS</h1>
-    <p data-aos="fade-up" data-aos-delay="200">Where Vision Meets Visuals</p>
-  </section>
+    <header class="header">
+        <nav class="navbar">
 
-  <section id="about" class="about" data-aos="fade-up">
-    <h2>About Us</h2>
-    <p><p>
-      Founded by Adhi and Lithu, fin. STUDIOS is a Colombo-based creative media production house with a passion for storytelling through visuals. We specialize in photography, videography, and post-production, focusing on capturing raw emotion, aesthetic details, and authentic moments that resonate.
-    </p>
-    <p>
-      At fin. STUDIOS, we believe visuals are more than just frames — they’re experiences, memories, and narratives frozen in time. Whether it's a cinematic highlight reel, a heartfelt event, or a scroll-stopping reel for social media, our work is driven by intention and crafted with precision.
-    </p>
-    <p>
-      We collaborate with brands, artists, and individuals to bring visions to life — blending creativity with technical finesse. From concept to final cut, we handle the full journey.
-    </p>
-  </section>
+            <a href="#home" class="brand">
+                <img src="images/logo_finonly.png" alt="fin. STUDIOS">
+            </a>
 
-  <section id="portfolio" class="portfolio">
-    <h2 data-aos="fade-up">Meet The Team</h2>
-    <div class="portfolio-gallery">
-      <div class="portfolio-item" data-aos="zoom-in">
-        <img src="images/tat.jpg" alt="Project 1">
-        <div class="overlay">
-          <h3>Lithu</h3>
-          <p>Co-Founder</p>
-        </div>
-      </div>
-      <div class="portfolio-item" data-aos="zoom-in">
-        <img src="images/tgr.jpg" alt="Project 2">
-        <div class="overlay">
-          <h3>Adhi</h3>
-          <p>Founder</p>
-        </div>
-      </div>
-      <!-- More projects -->
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">LET'S TALK <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">INDEPENDENT CREATIVE MEDIA PRODUCTION HOUSE</span>
+
+                <img src="images/logo.png" alt="fin. STUDIOS Logo" class="hero-logo">
+
+                <h1>Where Vision Meets <span>Visuals.</span></h1>
+
+                <p>
+                    We capture moments, create experiences and tell stories
+                    through the art of visual production.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#portfolio" class="button button-primary">
+                        EXPLORE OUR WORK <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="button button-outline">
+                        START A PROJECT
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>COLOMBO, SRI LANKA</span>
+                <span>CREATIVITY WITHOUT LIMITS</span>
+                <a href="#about">SCROLL TO EXPLORE ↓</a>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" class="about section-padding">
+
+            <div class="section-heading">
+                <span class="section-label">01 / WHO WE ARE</span>
+                <h2>Beyond the <span>Frame.</span></h2>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-content">
+                    <span class="about-kicker">A CREATIVE STUDIO FROM COLOMBO, SRI LANKA</span>
+                    <p class="about-lead">
+                        We believe the best visuals do more than look good.
+                        They make you <span>feel something.</span>
+                    </p>
+                    <p>
+                        fin. STUDIOS is an independent creative media production
+                        house built around visual storytelling. We bring ideas
+                        to life through photography, videography, event coverage
+                        and thoughtful post-production.
+                    </p>
+                    <p>
+                        Whether it is a carefully composed frame, a story in motion
+                        or the atmosphere of a live event, our focus stays the same:
+                        create work with intention, character and a point of view.
+                    </p>
+                    <a href="#portfolio" class="about-link">EXPLORE WHAT WE CREATE <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="about-visual" aria-label="fin. STUDIOS creative philosophy">
+                    <div class="about-visual-top"><span>THE FIN. APPROACH</span><span>01 — 03</span></div>
+                    <div class="about-visual-mark">fin<span>.</span></div>
+                    <div class="about-principles">
+                        <div><span>01</span><strong>IDEAS</strong><small>Start with a point of view.</small></div>
+                        <div><span>02</span><strong>FRAMES</strong><small>Shape it with intention.</small></div>
+                        <div><span>03</span><strong>STORIES</strong><small>Leave something that lasts.</small></div>
+                    </div>
+                    <div class="about-visual-bottom"><span>WHERE VISION MEETS VISUALS.</span><span>COLOMBO / LK</span></div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+
+        <section id="services" class="services section-padding">
+
+            <div class="section-heading">
+                <span class="section-label">02 / WHAT WE DO</span>
+                <h2>Our <span>Services.</span></h2>
+                <p>From the first frame to the final cut, every detail is considered.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <span class="service-category">STILL IMAGERY</span>
+                    <i class="fa-solid fa-camera"></i>
+                    <h3>Photography<span>.</span></h3>
+                    <p>Portraits, concepts and moments captured with intention — creating images that feel as memorable as the moments behind them.</p>
+                    <span class="service-footer">01 / VISUAL STORYTELLING</span>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <span class="service-category">MOTION PICTURES</span>
+                    <i class="fa-solid fa-video"></i>
+                    <h3>Videography<span>.</span></h3>
+                    <p>From creative films to brand visuals, we turn ideas into cinematic stories that hold attention and leave an impression.</p>
+                    <span class="service-footer">02 / MOTION &amp; STORY</span>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">03</span>
+                    <span class="service-category">LIVE MOMENTS</span>
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <h3>Event Coverage<span>.</span></h3>
+                    <p>The atmosphere, the details and the moments in between — thoughtfully documented through photography and film.</p>
+                    <span class="service-footer">03 / EVENTS &amp; EXPERIENCES</span>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <span class="service-category">THE FINAL FRAME</span>
+                    <i class="fa-solid fa-clapperboard"></i>
+                    <h3>Post-Production<span>.</span></h3>
+                    <p>Editing, colour grading and sound refinement — bringing every visual element together into a polished final piece.</p>
+                    <span class="service-footer">04 / EDIT &amp; FINISH</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PORTFOLIO SECTION -->
+
+<section id="portfolio" class="portfolio section-padding">
+
+    <div class="section-heading">
+        <span class="section-label">03 / SELECTED WORK</span>
+        <h2>Our <span>Portfolio.</span></h2>
+        <p>A collection of stories we've brought to life.</p>
     </div>
-  </section>
 
-  <section id="services" class="services" data-aos="fade-up">
-    <h2>What We Offer</h2>
-    <ul>
-      <li>Photography & Videography</li>
-      <li>Video Editting</li>
-      <li>Event Coverage</li>
-      <li>Post-Production</li>
-    </ul>
-  </section>
+    <div class="portfolio-grid">
 
-  <section id="contact" class="contact" data-aos="fade-up">
-    <h2>Contact Us</h2>
-    <p>WhatsApp : +94 72 189 7134</p>
-    <p>Email : finstudios.07@gmail.com</p>
-    <p>Instagram : @fin.studios07</p>
-  </section>
+        <!-- AGNISARAM -->
+        <div class="portfolio-card portfolio-agnisaram">
+            <div class="project-cover">
+                <span class="project-number">01</span>
+                <span class="project-category">THEME VIDEO</span>
+                <h3>AGNISARAM <span>'26</span></h3>
+                <span class="project-bottom">FIN. STUDIOS / 2026</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>Agnisaram '26</h3>
+                    <p>Theme Video · Videography</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+        </div>
 
-  <!-- AOS Script -->
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>AOS.init();</script>
-  <script src="script.js"></script>
+        <!-- BREAK THE SILENCE -->
+        <div class="portfolio-card portfolio-breakthesilence">
+            <div class="project-cover">
+                <span class="project-number">02</span>
+                <span class="project-category">CREATIVE CAMPAIGN</span>
+                <h3>BREAK <span>THE</span> SILENCE.</h3>
+                <span class="project-bottom">A VOICE THAT DESERVES TO BE HEARD.</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>Break The Silence.</h3>
+                    <p>Creative Campaign · Videography</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+        </div>
 
-  <footer>
-    <p>© 2025 fin. STUDIOS. All rights reserved.</p>
-  </footer>
+        <!-- காதல்.MP4 -->
+        <div class="portfolio-card portfolio-kaadhal">
+            <div class="project-cover">
+                <span class="project-number">03</span>
+                <span class="project-category">CREATIVE FILM</span>
+                <h3>காதல்<span>.mp4</span></h3>
+                <span class="project-bottom">A STORY TOLD THROUGH FRAMES.</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>காதல்.mp4</h3>
+                    <p>Creative Videography</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+        </div>
+
+        <!-- DAZZLING DEWDROPS -->
+        <div class="portfolio-card portfolio-dewdrops">
+            <div class="project-cover">
+                <span class="project-number">04</span>
+                <span class="project-category">LIVE EVENT COVERAGE</span>
+                <h3>DAZZLING<br><span>DEWDROPS '26</span></h3>
+                <span class="project-bottom">XCellence International</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>Dazzling Dewdrops '26</h3>
+                    <p>Concert · Event Coverage</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+        </div>
+
+        <!-- FASHION PHOTOSHOOT -->
+        <div class="portfolio-card portfolio-fashion">
+            <div class="project-cover">
+                <span class="project-number">05</span>
+                <span class="project-category">PHOTOGRAPHY</span>
+                <h3>FASHION<br><span>IN FRAME.</span></h3>
+                <span class="project-bottom">EDITORIAL PHOTOSHOOT</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>Fashion Editorial</h3>
+                    <p>Fashion · Photography</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+        </div>
+
+        <!-- UPCOMING INSTAGRAM SERIES -->
+        <div class="portfolio-card portfolio-comingsoon">
+            <div class="project-cover">
+                <span class="project-number">06</span>
+                <span class="project-category">ORIGINAL SERIES</span>
+                <div class="comingsoon-content">
+                    <span class="comingsoon-label">IN DEVELOPMENT</span>
+                    <h3>COMING<br><span>SOON.</span></h3>
+                </div>
+                <span class="project-bottom">SOMETHING NEW IS IN THE MAKING.</span>
+            </div>
+            <div class="project-info">
+                <div>
+                    <h3>Untitled Project</h3>
+                    <p>Original Instagram Series · Coming Soon</p>
+                </div>
+                <span class="project-arrow"><i class="fa-solid fa-hourglass-half"></i></span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="portfolio-footer">
+        <p>Want to see more of what we create?</p>
+        <div class="social-buttons">
+            <a href="https://www.instagram.com/fin.studios07/"
+               target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram"></i> INSTAGRAM
+            </a>
+
+            <a href="https://www.youtube.com/channel/UCu-5w-qBLFSG2orbOxcBYsQ"
+               target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-youtube"></i> YOUTUBE
+            </a>
+        </div>
+    </div>
+
+</section>
+
+
+        <!-- PACKAGES SECTION -->
+
+        <section id="packages" class="packages section-padding">
+
+            <div class="section-heading">
+                <span class="section-label">04 / WORK WITH US</span>
+                <h2>Our <span>Packages.</span></h2>
+                <p>Thoughtful creative solutions, shaped around your project.</p>
+            </div>
+
+            <div class="packages-intro">
+                <p>Every project is different. Tell us what you're creating, and we'll put together a quotation that fits your vision, requirements and scale.</p>
+                <span><i class="fa-solid fa-circle-check"></i> CUSTOM QUOTATIONS · NO ONE-SIZE-FITS-ALL PRICING</span>
+            </div>
+
+            <div class="packages-grid">
+                <article class="package-card">
+                    <div class="package-topline"><span>01</span><i class="fa-solid fa-camera"></i></div>
+                    <span class="package-type">STILL IMAGERY</span>
+                    <h3>Photography<span>.</span></h3>
+                    <p class="package-description">A considered approach to portraits, concepts, products and the moments worth keeping.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Scope and deliverables tailored to your shoot.</p>
+                    <a href="#contact" class="package-link">DISCUSS YOUR SHOOT <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="package-card package-featured">
+                    <div class="package-topline"><span>02</span><i class="fa-solid fa-video"></i></div>
+                    <span class="package-type">MOTION PICTURES</span>
+                    <h3>Videography<span>.</span></h3>
+                    <p class="package-description">Visual storytelling for creative films, brand content and ideas brought to life on screen.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Planned around the concept and production needs.</p>
+                    <a href="#contact" class="package-link">DISCUSS YOUR FILM <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="package-card">
+                    <div class="package-topline"><span>03</span><i class="fa-solid fa-calendar-days"></i></div>
+                    <span class="package-type">LIVE MOMENTS</span>
+                    <h3>Event Coverage<span>.</span></h3>
+                    <p class="package-description">Photography and film coverage that captures the atmosphere, details and defining moments.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">Coverage planned for your event and schedule.</p>
+                    <a href="#contact" class="package-link">PLAN YOUR COVERAGE <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="package-card package-custom">
+                    <div class="package-topline"><span>04</span><i class="fa-solid fa-clapperboard"></i></div>
+                    <span class="package-type">MADE FOR YOUR VISION</span>
+                    <h3>Custom Projects<span>.</span></h3>
+                    <p class="package-description">Have something different in mind? Let's shape a creative solution around your brief.</p>
+                    <div class="package-divider"></div>
+                    <p class="package-note">For collaborations and projects beyond the usual.</p>
+                    <a href="#contact" class="package-link">LET'S TALK <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+
+            <div class="packages-bottom">
+                <p>Have a specific brief or need more than one service?</p>
+                <a href="#contact" class="button button-primary">REQUEST A QUOTATION <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact" class="contact section-padding">
+
+            <div class="section-heading">
+                <span class="section-label">05 / GET IN TOUCH</span>
+                <h2>Let's Create <span>Something.</span></h2>
+                <p>Tell us a little about your idea. Let's make it happen.</p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-copy">
+                    <span class="contact-kicker">HAVE A PROJECT IN MIND?</span>
+                    <h3>Let's start a<br><span>conversation.</span></h3>
+                    <p>Whether you have a clear brief or just the beginning of an idea, send it our way. Share a few details and we'll take it from there.</p>
+                    <div class="contact-direct">
+                        <a href="mailto:finstudios.07@gmail.com"><i class="fa-solid fa-envelope"></i> finstudios.07@gmail.com</a>
+                        <a href="https://wa.me/94721897134" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> +94 72 189 7134</a>
+                    </div>
+                </div>
+
+                <form class="enquiry-form" id="enquiry-form">
+                    <div class="form-row">
+                        <label for="enquiry-name">YOUR NAME <span>*</span></label>
+                        <input id="enquiry-name" name="name" type="text" placeholder="How should we address you?" required maxlength="80">
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-email">EMAIL ADDRESS <span>*</span></label>
+                        <input id="enquiry-email" name="email" type="email" placeholder="you@example.com" required maxlength="120">
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-service">WHAT ARE YOU LOOKING FOR? <span>*</span></label>
+                        <select id="enquiry-service" name="service" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option>Photography</option>
+                            <option>Videography</option>
+                            <option>Event Coverage</option>
+                            <option>Post-Production</option>
+                            <option>Custom Project / Collaboration</option>
+                            <option>Not sure yet</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="enquiry-message">TELL US ABOUT YOUR PROJECT <span>*</span></label>
+                        <textarea id="enquiry-message" name="message" rows="5" placeholder="A few details about your idea, requirements or plans..." required maxlength="2000"></textarea>
+                    </div>
+                    <button type="submit" class="button button-primary enquiry-submit">SEND ENQUIRY VIA WHATSAPP <i class="fa-brands fa-whatsapp"></i></button>
+                    <p class="form-note"><i class="fa-solid fa-lock"></i> Your message will open in WhatsApp. You can review it before sending.</p>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="contact-social-row">
+                <span>FOLLOW OUR WORK</span>
+                <a href="https://www.instagram.com/fin.studios07/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> INSTAGRAM</a>
+                <a href="https://www.youtube.com/channel/UCu-5w-qBLFSG2orbOxcBYsQ" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i> YOUTUBE</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home">
+            <img src="images/logo.png" alt="fin. STUDIOS" class="footer-logo">
+        </a>
+
+        <p>Where Vision Meets Visuals.</p>
+
+        <div class="footer-socials">
+
+            <a href="https://www.instagram.com/fin.studios07/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.youtube.com/channel/UCu-5w-qBLFSG2orbOxcBYsQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 fin. STUDIOS. All rights reserved.</p>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+<script src="js/script.js"></script>
+
 </body>
 </html>
